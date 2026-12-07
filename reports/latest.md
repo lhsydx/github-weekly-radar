@@ -1,4 +1,4 @@
-# GitHub 开源项目雷达 · 2026-11-30
+# GitHub 开源项目雷达 · 2026-12-07
 
 > 候选项目 600 个；近30天新项目榜 10 个；增长榜 10 个。
 
@@ -6,31 +6,31 @@
 
 | # | 项目 | 赛道 | 简介 | 语言 | License | Star |
 |---:|---|---|---|---|---|---:|
-| 1 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | AI与智能体 | Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell. | Rust | Apache-2.0 | 11.7k |
-| 2 | [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) | AI与智能体 | 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 | TypeScript | MIT | 6.9k |
-| 3 | [XinaTian/MROffice](https://github.com/XinaTian/MROffice) | AI与智能体 | MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line. | TypeScript | AGPL-3.0 | 5.9k |
-| 4 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | AI与智能体 | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R. | Rust | MIT | 5.0k |
-| 5 | [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | AI与智能体 | Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies. | TypeScript | MIT | 3.9k |
-| 6 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | AI与智能体 | Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. | Python | MIT | 3.8k |
-| 7 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | AI与智能体 | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D games, playable ads & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more. | TypeScript | Apache-2.0 | 3.8k |
-| 8 | [RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism) | 效率与开发工具 | Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0) | JavaScript | GPL-3.0 | 3.4k |
-| 9 | [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) | AI与智能体 | Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization | Python | MIT | 3.0k |
-| 10 | [DIYgod/pinky](https://github.com/DIYgod/pinky) | AI与智能体 | Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone. | Go | Apache-2.0 | 2.9k |
+| 1 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | AI与智能体 | Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. | Rust | MIT | 14.8k |
+| 2 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | AI与智能体 | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server | Rust | GPL-3.0 | 11.6k |
+| 3 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | AI与智能体 | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R. | Rust | Apache-2.0 | 6.8k |
+| 4 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | AI与智能体 | Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload). | Assembly | MIT | 6.4k |
+| 5 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | AI与智能体 | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more). | TypeScript | Apache-2.0 | 5.9k |
+| 6 | [XinaTian/MROffice](https://github.com/XinaTian/MROffice) | AI与智能体 | MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex. | TypeScript | AGPL-3.0 | 5.1k |
+| 7 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | AI与智能体 | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. | Python | MIT | 4.9k |
+| 8 | [RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism) | 效率与开发工具 | Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0) | JavaScript | GPL-3.0 | 4.8k |
+| 9 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | AI与智能体 | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs. | TypeScript | MIT | 4.4k |
+| 10 | [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | AI与智能体 | Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies. | TypeScript | MIT | 4.3k |
 
 ## 7天增长 Top 10
 
 | # | 项目 | 赛道 | 总 Star | 7天新增 | 增长率 | 日均 Star |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 效率与开发工具 | 145.7k | 12.4k | 9.3% | 564.5 |
-| 2 | [morluto/rea](https://github.com/morluto/rea) | AI与智能体 | 483.7k | 9.3k | 2.0% | 2101.0 |
-| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | AI与智能体 | 213.1k | 5.9k | 2.9% | 222.4 |
-| 4 | [obra/superpowers](https://github.com/obra/superpowers) | AI与智能体 | 330.0k | 5.7k | 1.8% | 792.6 |
-| 5 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | AI与智能体 | 68.3k | 5.4k | 8.6% | 256.3 |
-| 6 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | AI与智能体 | 75.7k | 5.2k | 7.4% | 332.6 |
-| 7 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | AI与智能体 | 18.9k | 5.2k | 37.9% | 37.0 |
-| 8 | [mattpocock/skills](https://github.com/mattpocock/skills) | AI与智能体 | 335.7k | 5.1k | 1.5% | 1120.0 |
-| 9 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 效率与开发工具 | 77.7k | 4.8k | 6.5% | 250.2 |
-| 10 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | AI与智能体 | 201.6k | 4.6k | 2.3% | 1177.7 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 效率与开发工具 | 161.1k | 15.3k | 10.5% | 607.5 |
+| 2 | [morluto/rea](https://github.com/morluto/rea) | AI与智能体 | 491.6k | 8.0k | 1.7% | 2072.7 |
+| 3 | [mattpocock/skills](https://github.com/mattpocock/skills) | AI与智能体 | 341.4k | 5.7k | 1.7% | 1113.0 |
+| 4 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | AI与智能体 | 39.8k | 5.0k | 14.5% | 926.8 |
+| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | AI与智能体 | 317.8k | 4.7k | 1.5% | 983.4 |
+| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | AI与智能体 | 217.7k | 4.5k | 2.1% | 225.5 |
+| 7 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | AI与智能体 | 206.1k | 4.5k | 2.2% | 1156.5 |
+| 8 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | AI与智能体 | 80.0k | 4.4k | 5.8% | 341.2 |
+| 9 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | AI与智能体 | 123.1k | 4.1k | 3.4% | 318.9 |
+| 10 | [obra/superpowers](https://github.com/obra/superpowers) | AI与智能体 | 334.0k | 4.0k | 1.2% | 788.9 |
 
 ## 口径说明
 
@@ -41,5 +41,5 @@
 - 排除：纯 Awesome/资料清单、课程作业、镜像、纯数据集与纯模型权重等。
 - 重复项目保留原始名次，并标记“⭐双榜”。
 
-生成时间：2026-11-30T05:39:32.891169Z  
-对比快照：2026-11-23
+生成时间：2026-12-07T05:41:47.666429Z  
+对比快照：2026-11-30
